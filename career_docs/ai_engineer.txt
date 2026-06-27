@@ -1,0 +1,13 @@
+An AI Engineer builds AI applications using machine learning and generative AI.
+
+Important skills:
+Python
+Machine Learning
+Deep Learning
+LangChain
+LLMs
+RAG
+Vector Databases
+
+Learning path:
+Python → Machine Learning → Deep Learning → LLMs → RAG

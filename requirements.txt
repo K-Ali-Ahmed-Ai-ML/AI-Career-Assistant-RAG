@@ -1,0 +1,15 @@
+python
+streamlit 
+pandas 
+numpy
+langchain
+langchain-community
+langchain-ollama
+langchain-text-splitters
+chromadb
+sentece-transformers
+torch
+torchvision
+tf-keras
+ollama
+pypdf

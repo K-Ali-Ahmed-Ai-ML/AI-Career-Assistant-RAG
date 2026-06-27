@@ -1,0 +1,11 @@
+A Data Analyst analyzes business data and creates reports.
+
+Important skills:
+Excel
+SQL
+Power BI
+Tableau
+Python
+
+Learning path:
+Excel → SQL → Power BI → Projects

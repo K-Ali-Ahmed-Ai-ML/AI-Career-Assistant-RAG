@@ -1,0 +1,12 @@
+A Data Scientist works with data, statistics, machine learning and business insights.
+
+Important skills:
+Python
+SQL
+Machine Learning
+Statistics
+Pandas
+NumPy
+
+Learning path:
+Python → Statistics → Machine Learning → Projects
